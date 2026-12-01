@@ -29,6 +29,7 @@ The following assets are currently available:
 | [Xamarin](/xamarin)<br/><a href="/xamarin/Xamagon/png/Xamagon.png" width="250px"><img src="/xamarin/Xamagon/png/Xamagon.png" width="300px"/></a> | Xamarin logo for supporters of the [Xamarin platform](https://xamarin.com) for iOS, Android, tvOS, watchOS, and macOS development with .NET. |
 | [WiX Toolset](/wix)<br/><a href="/wix/wix-white.png"><img src="/wix/wix-white.png" width="250px"/></a> | WiX Toolset logo for supporters of the [WiX Toolset](http://wixtoolset.org/) |
 | [Silk.NET](/silk.net)<br/><a href="/silk.net/silkdotnet_v3.png"><img src="/silk.net/silkdotnet_v3.png" width="250px"/></a> | Silk.NET logo for supporters of the [Silk.NET](https://github.com/dotnet/Silk.NET) low-level, high-speed graphics & compute library. |
+| [dotnet-bot variants](/dotnet-bot-variants)<br/><a href="/dotnet-bot-variants/reactions/_preview.png"><img src="/dotnet-bot-variants/reactions/dotnet-bot-hello.png" width="250px"/></a> | 103 dotnet-bot stickers, UI states and team scenes (SVG + PNG, no text). |
 
 
 ## Contributing
